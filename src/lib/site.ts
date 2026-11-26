@@ -9,7 +9,8 @@ export const site = {
   phone: "",
   email: "",
   address: { ar: "", en: "" },
-  url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  /** Used for search engines and link previews. Change it with a custom domain. */
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://primeprint.nazem-msouti.workers.dev",
 };
 
 export const instagramUrl = `https://www.instagram.com/${site.instagram}/`;

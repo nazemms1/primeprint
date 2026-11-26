@@ -2,6 +2,13 @@
 
 موقع تعريفي (Landing page) لمطبعة برايم برنت، بالعربية والإنجليزية، بالوضع الفاتح، ومتجاوب مع جميع الشاشات.
 
+## 🔗 رابط الموقع
+
+**<https://primeprint.nazem-msouti.workers.dev>**
+
+- العربية: <https://primeprint.nazem-msouti.workers.dev/ar>
+- English: <https://primeprint.nazem-msouti.workers.dev/en>
+
 إنستغرام: [@primeprint2026](https://www.instagram.com/primeprint2026/)
 
 ## التقنيات
@@ -34,6 +41,14 @@ pnpm dev
 | `pnpm typecheck` | فحص الأنواع |
 | `pnpm preview` | بناء الموقع وتجربته محلياً كما سيعمل على Cloudflare |
 | `pnpm run deploy` | بناء الموقع ونشره على Cloudflare |
+
+## النشر
+
+الموقع منشور على Cloudflare Workers باسم `primeprint`. رفع الكود إلى GitHub لا ينشره تلقائياً، لذلك بعد أي تعديل نفّذ:
+
+```bash
+pnpm run deploy
+```
 
 ## تعديل المعلومات
 
