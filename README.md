@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Prime Print | برايم برنت
 
-## Getting Started
+موقع تعريفي (Landing page) لمطبعة برايم برنت، بالعربية والإنجليزية، بالوضع الفاتح، ومتجاوب مع جميع الشاشات.
 
-First, run the development server:
+إنستغرام: [@primeprint2026](https://www.instagram.com/primeprint2026/)
+
+## التقنيات
+
+- Next.js 16 (App Router) مع تصدير ثابت
+- Tailwind CSS v4 و shadcn/ui مع دعم RTL
+- ترجمة مدمجة بدون مكتبات إضافية
+- Cloudflare Workers لاستضافة الملفات
+
+## محتوى الصفحة
+
+الواجهة الرئيسية، المنتجات، آلية العمل، التشطيبات، نموذج طلب عرض السعر، الأسئلة الشائعة، والتواصل.
+
+## التشغيل المحلي
+
+يتطلب Node.js 22 وما فوق و pnpm.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ثم افتح `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| الأمر | الوظيفة |
+| --- | --- |
+| `pnpm dev` | تشغيل نسخة التطوير |
+| `pnpm test` | تشغيل الاختبارات |
+| `pnpm lint` | فحص الكود |
+| `pnpm typecheck` | فحص الأنواع |
+| `pnpm preview` | بناء الموقع وتجربته محلياً كما سيعمل على Cloudflare |
+| `pnpm run deploy` | بناء الموقع ونشره على Cloudflare |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## تعديل المعلومات
 
-## Learn More
+| ما تريد تعديله | الملف |
+| --- | --- |
+| واتساب، الهاتف، البريد، العنوان، رابط الموقع | `src/lib/site.ts` |
+| النصوص العربية | `src/i18n/dictionaries/ar.ts` |
+| النصوص الإنجليزية | `src/i18n/dictionaries/en.ts` |
+| رسومات المنتجات | `src/components/art/product-art.tsx` |
+| الشعار المؤقت | `src/components/brand/marks.tsx` و `src/app/icon.svg` |
+| الألوان | `src/app/globals.css` |
 
-To learn more about Next.js, take a look at the following resources:
+الحقول الفارغة في `site.ts` لا تظهر في الموقع. عند إضافة رقم واتساب يتحول إرسال طلبات السعر من إنستغرام إلى واتساب تلقائياً.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+أي نص يضاف بالإنجليزية يجب أن يضاف بالعربية أيضاً، والاختبارات تتحقق من ذلك.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## ملاحظة
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+الشعار والألوان ورسومات المنتجات وقائمة المنتجات والتشطيبات **مؤقتة** إلى أن يتم اعتماد المعلومات الرسمية للمطبعة.
