@@ -1,14 +1,29 @@
 import { cn } from "@/lib/utils";
 
-/** Temporary logo: overlapping process inks. Replace with the official logo. */
+/**
+ * The shop's logo mark, traced from its Instagram profile picture.
+ * The main shape takes the text color so it works on light and teal surfaces.
+ */
 export function BrandMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 40 40" aria-hidden="true" className={cn("size-9", className)}>
-      <g className="[&>circle]:mix-blend-multiply">
-        <circle cx="15" cy="15" r="11" className="fill-brand-cyan" />
-        <circle cx="25" cy="15" r="11" className="fill-brand-magenta" />
-        <circle cx="20" cy="24" r="11" className="fill-brand-yellow" />
-      </g>
+    <svg
+      viewBox="56 13 688 809"
+      aria-hidden="true"
+      className={cn("h-10 w-auto text-brand-teal", className)}
+    >
+      <path
+        fill="currentColor"
+        d="M68 215 400 25 732 215 732 485 405 668 405 590 655 445 655 260 400 110 68 298Z"
+      />
+      <path
+        fill="currentColor"
+        fillRule="evenodd"
+        d="M400 215 632 345 400 480 240 390 140 448 68 405ZM400 300 482 347 400 398 318 347Z"
+      />
+      <path
+        className="fill-brand-coral"
+        d="M68 405 142 448 142 635 232 688 232 500 405 590 405 668 308 620 308 810 68 672Z"
+      />
     </svg>
   );
 }
@@ -31,21 +46,17 @@ export function RegistrationMark({ className }: { className?: string }) {
   );
 }
 
-/** The control strip along the edge of a press sheet. */
+/** A press control strip in the brand's own inks. */
 export function ColorBar({ className }: { className?: string }) {
   const swatches = [
-    "bg-brand-cyan",
-    "bg-brand-magenta",
-    "bg-brand-yellow",
-    "bg-ink",
-    "bg-brand-cyan/60",
-    "bg-brand-magenta/60",
-    "bg-brand-yellow/60",
-    "bg-ink/60",
-    "bg-brand-cyan/30",
-    "bg-brand-magenta/30",
-    "bg-brand-yellow/30",
-    "bg-ink/30",
+    "bg-brand-teal",
+    "bg-brand-teal-mid",
+    "bg-brand-teal-mid/60",
+    "bg-brand-teal-mid/30",
+    "bg-brand-coral",
+    "bg-brand-coral/70",
+    "bg-brand-coral/45",
+    "bg-brand-coral/20",
   ];
   return (
     <div aria-hidden="true" className={cn("flex h-2 w-full", className)}>

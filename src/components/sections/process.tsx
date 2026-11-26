@@ -3,16 +3,16 @@ import type { Dictionary } from "@/i18n/dictionaries/en";
 import { SectionHeading } from "./section-heading";
 
 const stages = [
-  { Icon: MessageSquareText, color: "bg-brand-cyan text-ink" },
-  { Icon: PenTool, color: "bg-brand-magenta text-ink" },
-  { Icon: FileCheck2, color: "bg-brand-yellow text-ink" },
-  { Icon: Printer, color: "bg-ink text-white" },
-  { Icon: PackageCheck, color: "bg-brand-cyan text-ink" },
+  { Icon: MessageSquareText, color: "bg-brand-teal text-white" },
+  { Icon: PenTool, color: "bg-brand-coral text-ink" },
+  { Icon: FileCheck2, color: "bg-brand-teal-mid text-white" },
+  { Icon: Printer, color: "bg-brand-coral text-ink" },
+  { Icon: PackageCheck, color: "bg-brand-teal text-white" },
 ];
 
 export function Process({ dict }: { dict: Dictionary["process"] }) {
   return (
-    <section id="process" aria-labelledby="process-title" className="border-y bg-sand py-20 lg:py-28">
+    <section id="process" aria-labelledby="process-title" className="border-y bg-mist py-20 lg:py-28">
       <div className="container-page">
         <SectionHeading
           id="process-title"

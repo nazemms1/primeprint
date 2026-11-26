@@ -3,7 +3,7 @@ import { InstagramIcon } from "@/components/brand/icons";
 import { BrandMark, ColorBar } from "@/components/brand/marks";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/en";
-import { instagramUrl, site } from "@/lib/site";
+import { instagramUrl, mapUrl, site } from "@/lib/site";
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const { footer, nav, brand } = dict;
@@ -82,7 +82,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                   rel="noopener noreferrer"
                   className="group flex min-h-11 items-center gap-3"
                 >
-                  <span className="grid size-10 shrink-0 place-items-center rounded-full bg-sand transition-colors group-hover:bg-brand-yellow">
+                  <span className="grid size-10 shrink-0 place-items-center rounded-full bg-mist transition-colors group-hover:bg-brand-blush">
                     <Icon className="size-5" />
                   </span>
                   <span className="min-w-0">
@@ -95,11 +95,16 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               </li>
             ))}
             {address && (
-              <li className="flex items-center gap-3">
-                <span className="grid size-10 shrink-0 place-items-center rounded-full bg-sand">
-                  <MapPin aria-hidden="true" className="size-5" />
-                </span>
-                <span>{address}</span>
+              <li>
+                <a href={mapUrl} target="_blank" rel="noopener noreferrer" className="group flex min-h-11 items-center gap-3">
+                  <span className="grid size-10 shrink-0 place-items-center rounded-full bg-mist transition-colors group-hover:bg-brand-blush">
+                    <MapPin aria-hidden="true" className="size-5" />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-xs text-muted-foreground">{footer.address}</span>
+                    <span className="block font-medium">{address}</span>
+                  </span>
+                </a>
               </li>
             )}
           </ul>

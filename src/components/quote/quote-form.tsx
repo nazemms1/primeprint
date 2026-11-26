@@ -93,7 +93,7 @@ export function QuoteForm({ labels, products, contact }: Props) {
       <div role="status" className="flex flex-col gap-5">
         <div>
           <h3 className="flex items-center gap-2 text-2xl font-bold">
-            <span className="grid size-8 place-items-center rounded-full bg-brand-yellow">
+            <span className="grid size-8 place-items-center rounded-full bg-brand-blush">
               <Check aria-hidden="true" className="size-5" />
             </span>
             {labels.readyTitle}
@@ -105,7 +105,7 @@ export function QuoteForm({ labels, products, contact }: Props) {
 
         <div>
           <p className="mb-2 text-sm font-medium">{labels.messageLabel}</p>
-          <pre className="rounded-xl border bg-sand p-4 font-sans text-base leading-relaxed break-words whitespace-pre-wrap select-all">
+          <pre className="rounded-xl border bg-mist p-4 font-sans text-base leading-relaxed break-words whitespace-pre-wrap select-all">
             {result.message}
           </pre>
         </div>

@@ -11,7 +11,7 @@ export function Quote({ dict }: { dict: Dictionary }) {
   }));
 
   return (
-    <section id="quote" aria-labelledby="quote-title" className="border-y bg-sand py-20 lg:py-28">
+    <section id="quote" aria-labelledby="quote-title" className="border-y bg-mist py-20 lg:py-28">
       <div className="container-page grid gap-12 lg:grid-cols-[1fr_1.25fr] lg:gap-16">
         <div>
           <SectionHeading

@@ -28,12 +28,13 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  /* Print inks */
+  /* Brand inks, sampled from the shop's logo */
   --color-ink: var(--ink);
-  --color-brand-cyan: var(--brand-cyan);
-  --color-brand-magenta: var(--brand-magenta);
-  --color-brand-yellow: var(--brand-yellow);
-  --color-sand: var(--sand);
+  --color-brand-teal: var(--brand-teal);
+  --color-brand-teal-mid: var(--brand-teal-mid);
+  --color-brand-coral: var(--brand-coral);
+  --color-brand-blush: var(--brand-blush);
+  --color-mist: var(--mist);
 
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
@@ -47,30 +48,31 @@
 :root {
   color-scheme: light;
 
-  --ink: #16161d;
-  --brand-cyan: #00aeef;
-  --brand-magenta: #ec008c;
-  --brand-yellow: #ffd100;
-  --sand: #f3f0e8;
+  --ink: #0c272c;
+  --brand-teal: #02454e;
+  --brand-teal-mid: #0b6b73;
+  --brand-coral: #f58a85;
+  --brand-blush: #fde8e6;
+  --mist: #edf4f4;
 
-  --background: #fcfbf8;
+  --background: #fbfdfd;
   --foreground: var(--ink);
   --card: #ffffff;
   --card-foreground: var(--ink);
   --popover: #ffffff;
   --popover-foreground: var(--ink);
-  --primary: #c8076b;
+  --primary: var(--brand-teal);
   --primary-foreground: #ffffff;
-  --secondary: var(--sand);
+  --secondary: var(--mist);
   --secondary-foreground: var(--ink);
-  --muted: var(--sand);
-  --muted-foreground: #565664;
-  --accent: var(--sand);
+  --muted: var(--mist);
+  --muted-foreground: #4b6367;
+  --accent: var(--mist);
   --accent-foreground: var(--ink);
   --destructive: #b91c1c;
-  --border: #e6e2d8;
-  --input: #d6d1c4;
-  --ring: #0087bd;
+  --border: #dbe7e8;
+  --input: #c7d8da;
+  --ring: var(--brand-teal-mid);
   --radius: 0.75rem;
 }
 

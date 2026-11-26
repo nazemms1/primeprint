@@ -1,17 +1,17 @@
 export const en = {
   meta: {
-    title: "Prime Print | Printing, packaging and finishing",
+    title: "PrimePrint | Printing and advertising materials in Damascus",
     description:
-      "Business cards, packaging, stickers, banners and more. Design, proof, printing and finishing handled in one place.",
+      "All kinds of commercial and art printing and advertising materials. Paper and cardboard bags, business cards, posters and more, in Damascus.",
   },
   brand: {
-    name: "Prime Print",
-    tagline: "Print house",
+    name: "PrimePrint",
+    tagline: "Where Idea Takes Prestige",
   },
   nav: {
-    products: "Products",
+    products: "Our work",
     process: "How we work",
-    finishes: "Finishes",
+    finishes: "Details",
     faq: "FAQ",
     contact: "Contact",
     quote: "Get a quote",
@@ -25,58 +25,57 @@ export const en = {
     primary: "Main navigation",
   },
   hero: {
-    eyebrow: "From design to delivery",
-    title: "Your brand,",
-    titleAccent: "beautifully printed.",
+    eyebrow: "Print house in Damascus",
+    title: "Where ideas",
+    titleAccent: "take prestige.",
     description:
-      "Business cards, packaging, stickers, banners and more. Design, proof, printing and finishing handled in one place.",
+      "All kinds of commercial and art printing and advertising materials. We specialize in paper and cardboard bags.",
     primaryCta: "Request a quote",
-    secondaryCta: "Browse products",
+    secondaryCta: "See our work",
     highlights: [
-      "Design support",
-      "Proof before printing",
-      "One place, start to finish",
+      "Paper and cardboard bags",
+      "Poster printing and installation",
+      "Commercial and art prints",
     ],
-    visualLabel: "Samples of printed products",
+    bagsPhoto: "Printed bags on display in our office",
+    printerPhoto: "A poster coming off our large format printer",
+    foilPhoto: "Black bags with gold foil logos",
   },
   products: {
-    eyebrow: "What we print",
-    title: "Everything your business puts on paper, and beyond",
+    eyebrow: "Our work",
+    title: "Printed by PrimePrint",
     description:
-      "Pick a product to start your request. If you need something that is not listed, ask us.",
+      "Real pieces from our shop. Pick one to start your request, and ask us about anything else.",
     request: "Request this",
     items: {
+      bags: {
+        name: "Paper and cardboard bags",
+        description:
+          "Our specialty: branded bags in many sizes, colors and handle styles.",
+      },
       businessCards: {
         name: "Business cards",
-        description: "Crisp cards on thick stock that make a first impression.",
+        description:
+          "Cards that carry your identity, with options such as gold details.",
       },
-      flyers: {
-        name: "Flyers and brochures",
-        description: "Leaflets, folded brochures and menus for your campaigns.",
+      posters: {
+        name: "Posters and advertising materials",
+        description:
+          "Large format printing and installation for shops and cafés.",
       },
-      packaging: {
+      boxes: {
         name: "Boxes and packaging",
-        description: "Custom boxes, bags and sleeves that carry your identity.",
+        description: "Printed boxes for perfumes, gifts and products.",
       },
-      stickers: {
-        name: "Stickers and labels",
-        description: "Product labels and die-cut stickers in any shape.",
+      hangTags: {
+        name: "Hang tags and labels",
+        description:
+          "Punched tags for clothing and products, with your logo or QR code.",
       },
-      banners: {
-        name: "Banners and roll-ups",
-        description: "Large format pieces for shops, events and exhibitions.",
-      },
-      catalogs: {
-        name: "Books and catalogs",
-        description: "Catalogs, booklets and notebooks, bound with care.",
-      },
-      invitations: {
-        name: "Invitations and cards",
-        description: "Wedding and event invitations with elegant finishes.",
-      },
-      merch: {
-        name: "Branded gifts",
-        description: "Mugs, apparel and giveaways printed with your logo.",
+      commercial: {
+        name: "Brochures and commercial prints",
+        description:
+          "Brochures, flyers and matching sets for companies and exhibitions.",
       },
     },
   },
@@ -100,43 +99,34 @@ export const en = {
       },
       {
         title: "Print and finishing",
-        description: "Printing, cutting, lamination, folding and binding.",
+        description: "Printing, cutting, foil, folding and assembly.",
       },
       {
-        title: "Delivery",
-        description: "Your order is checked, packed and handed over to you.",
+        title: "Delivery or installation",
+        description: "We hand over your order, or install your posters.",
       },
     ],
   },
   finishes: {
-    eyebrow: "Finishes",
-    title: "The details your hands notice",
-    description:
-      "A finish changes how a print feels. We help you choose what suits your piece and budget.",
+    eyebrow: "Details",
+    title: "The details that give your print its prestige",
+    description: "Seen in our own work. Tell us what you have in mind.",
     items: [
       {
-        name: "Matte or gloss lamination",
-        description: "A protective layer, soft and calm or bright and vivid.",
+        name: "Gold foil",
+        description: "Metallic logos and ornaments that stand out.",
       },
       {
-        name: "Foil stamping",
-        description: "Metallic gold, silver and color accents.",
+        name: "Cutting and punching",
+        description: "Special shapes, holes and rounded corners.",
       },
       {
-        name: "Spot UV",
-        description: "A raised shine on the parts you want to stand out.",
+        name: "Gloss or matte surfaces",
+        description: "Bright and vivid, or calm and soft.",
       },
       {
-        name: "Embossing",
-        description: "Logos and titles pressed into relief.",
-      },
-      {
-        name: "Die cutting",
-        description: "Custom shapes, windows and rounded corners.",
-      },
-      {
-        name: "Binding",
-        description: "Stapled, glued, spiral or hardcover.",
+        name: "Bag handles",
+        description: "Cord handles in colors that match your brand.",
       },
     ],
   },
@@ -156,7 +146,7 @@ export const en = {
     designReady: "I have a ready design",
     designNeeded: "I need help with the design",
     details: "Details (optional)",
-    detailsPlaceholder: "Size, paper, finishing, deadline…",
+    detailsPlaceholder: "Size, paper, colors, finishing, deadline…",
     errors: {
       name: "Please enter your name",
       product: "Please choose a product",
@@ -173,7 +163,7 @@ export const en = {
     copyFailed: "Could not copy. Select the text and copy it manually.",
     edit: "Edit request",
     messageLabel: "Your message",
-    messageIntro: "Hello Prime Print, I would like a quote:",
+    messageIntro: "Hello PrimePrint, I would like a quote:",
     messageName: "Name",
     messageProduct: "Product",
     messageQuantity: "Quantity",
@@ -184,6 +174,11 @@ export const en = {
     eyebrow: "FAQ",
     title: "Questions before you print",
     items: [
+      {
+        question: "Where can I find you?",
+        answer:
+          "In Damascus, on Khaled Ibn Al-Walid Street, behind Al-Koukh Pizza. You are welcome to visit our office and see samples.",
+      },
       {
         question: "Which files should I send?",
         answer:
@@ -204,27 +199,24 @@ export const en = {
         answer:
           "It depends on the product, quantity and finishing. We confirm the timing with your quote, before any work starts.",
       },
-      {
-        question: "Why can printed colors differ from my screen?",
-        answer:
-          "Screens make color with light (RGB) while printing uses inks (CMYK). Reviewing a proof before printing helps avoid surprises.",
-      },
     ],
   },
   cta: {
-    title: "Have something to print?",
-    description: "Send us the idea. We will reply with the options and a quote.",
+    title: "Visit us at our office",
+    description: "See samples of our work and tell us what you need.",
     button: "Message us on Instagram",
+    map: "Open in Maps",
   },
   footer: {
     description:
-      "A print house for brands, shops and occasions, from the first sketch to the finished piece.",
+      "Commercial and art printing and advertising materials, from our office in Damascus.",
     explore: "Explore",
     contact: "Contact us",
     instagram: "Instagram",
     whatsapp: "WhatsApp",
     phone: "Phone",
     email: "Email",
+    address: "Address",
     rights: "All rights reserved.",
     backToTop: "Back to top",
   },

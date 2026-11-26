@@ -3,6 +3,8 @@ import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 
 const baseConfig: NextConfig = {
   poweredByHeader: false,
+  // Static hosting has no image server; photos are already sized and compressed.
+  images: { unoptimized: true },
   experimental: {
     // Bilingual 404 for addresses outside the [locale] routes.
     globalNotFound: true,

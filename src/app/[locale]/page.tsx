@@ -18,12 +18,19 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   if (!isLocale(locale)) notFound();
   const dict = getDictionary(locale);
 
-  const organization = {
+  const business = {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": "LocalBusiness",
     name: dict.brand.name,
+    slogan: dict.brand.tagline,
     description: dict.meta.description,
     url: `${site.url}/${locale}`,
+    image: `${site.url}/og.jpg`,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: site.address[locale],
+      addressCountry: "SY",
+    },
     sameAs: [instagramUrl],
   };
 
@@ -32,7 +39,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(organization).replace(/</g, "\\u003c"),
+          __html: JSON.stringify(business).replace(/</g, "\\u003c"),
         }}
       />
       <a
@@ -50,7 +57,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         <Finishes dict={dict.finishes} />
         <Quote dict={dict} />
         <Faq dict={dict.faq} />
-        <Cta dict={dict.cta} />
+        <Cta dict={dict.cta} address={site.address[locale]} />
       </main>
       <Footer locale={locale} dict={dict} />
     </QuoteProvider>

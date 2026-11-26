@@ -8,10 +8,17 @@ export const site = {
   whatsapp: "",
   phone: "",
   email: "",
-  address: { ar: "", en: "" },
+  /** From the shop's Instagram bio. */
+  address: {
+    ar: "دمشق، شارع خالد بن الوليد، خلف بيتزا الكوخ",
+    en: "Khaled Ibn Al-Walid Street, behind Al-Koukh Pizza, Damascus, Syria",
+  },
+  /** What the map is asked to find. Replace with the exact pin when available. */
+  mapQuery: "شارع خالد بن الوليد، دمشق، سوريا",
   /** Used for search engines and link previews. Change it with a custom domain. */
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://primeprint.nazem-msouti.workers.dev",
 };
 
 export const instagramUrl = `https://www.instagram.com/${site.instagram}/`;
 export const instagramChatUrl = `https://ig.me/m/${site.instagram}`;
+export const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapQuery)}`;

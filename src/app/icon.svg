@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
-  <g style="isolation:isolate">
-    <circle cx="15" cy="15" r="11" fill="#00aeef"/>
-    <circle cx="25" cy="15" r="11" fill="#ec008c" style="mix-blend-mode:multiply"/>
-    <circle cx="20" cy="24" r="11" fill="#ffd100" style="mix-blend-mode:multiply"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" rx="220" fill="#02454e"/>
+  <g transform="translate(100 83)">
+    <path fill="#fff" d="M68 215 400 25 732 215 732 485 405 668 405 590 655 445 655 260 400 110 68 298Z"/>
+    <path fill="#fff" fill-rule="evenodd" d="M400 215 632 345 400 480 240 390 140 448 68 405ZM400 300 482 347 400 398 318 347Z"/>
+    <path fill="#f58a85" d="M68 405 142 448 142 635 232 688 232 500 405 590 405 668 308 620 308 810 68 672Z"/>
   </g>
 </svg>

@@ -19,10 +19,11 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
     <header className="sticky top-0 z-40 border-b bg-background/90 backdrop-blur-md">
       <div className="container-page flex h-18 items-center justify-between gap-3">
         <a href="#top" aria-label={`${brand.name} - ${nav.home}`} className="flex min-w-0 items-center gap-2.5">
-          <BrandMark className="shrink-0 max-[359px]:size-7" />
+          <BrandMark className="shrink-0 max-[359px]:h-7" />
           <span className="flex min-w-0 flex-col leading-tight">
-            <span className="truncate font-heading text-lg font-bold max-[359px]:text-[0.95rem]">{brand.name}</span>
-            <span className="truncate text-xs text-muted-foreground">{brand.tagline}</span>
+            <span className="truncate font-heading text-lg font-bold text-brand-teal max-[359px]:text-[0.95rem]">{brand.name}</span>
+            {/* Too long to sit beside the buttons on narrow phones. */}
+            <span className="truncate text-xs text-muted-foreground max-[429px]:hidden">{brand.tagline}</span>
           </span>
         </a>
 
@@ -31,7 +32,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             <a
               key={link.href}
               href={link.href}
-              className="rounded-full px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-sand hover:text-foreground"
+              className="rounded-full px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-mist hover:text-foreground"
             >
               {link.label}
             </a>
