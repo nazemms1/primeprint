@@ -1,4 +1,5 @@
 import { RegistrationMark } from "@/components/brand/marks";
+import { Reveal } from "@/components/motion/reveal";
 
 export function SectionHeading({
   id,
@@ -12,9 +13,9 @@ export function SectionHeading({
   description?: string;
 }) {
   return (
-    <div className="max-w-2xl">
-      <p className="mb-4 flex items-center gap-2 text-sm font-semibold text-primary">
-        <RegistrationMark className="size-4" />
+    <Reveal className="max-w-2xl">
+      <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-border/70 bg-card/80 px-3.5 py-1.5 text-sm font-semibold text-primary shadow-2xs">
+        <RegistrationMark className="size-4 text-brand-teal-mid" />
         {eyebrow}
       </p>
       <h2
@@ -28,6 +29,6 @@ export function SectionHeading({
           {description}
         </p>
       )}
-    </div>
+    </Reveal>
   );
 }

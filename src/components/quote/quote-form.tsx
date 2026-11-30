@@ -90,7 +90,10 @@ export function QuoteForm({ labels, products, contact }: Props) {
   if (result) {
     const isWhatsapp = result.channel.type === "whatsapp";
     return (
-      <div role="status" className="flex flex-col gap-5">
+      <div
+        role="status"
+        className="flex flex-col gap-5 animate-in fade-in slide-in-from-bottom-3 duration-300"
+      >
         <div>
           <h3 className="flex items-center gap-2 text-2xl font-bold">
             <span className="grid size-8 place-items-center rounded-full bg-brand-blush">
@@ -220,7 +223,7 @@ export function QuoteForm({ labels, products, contact }: Props) {
           ].map((choice) => (
             <label
               key={choice.label}
-              className="flex min-h-12 cursor-pointer items-center gap-3 rounded-lg border border-input bg-card px-3.5 py-2 transition-colors has-checked:border-primary has-checked:bg-primary/5 has-focus-visible:ring-3 has-focus-visible:ring-ring/50"
+              className="flex min-h-12 cursor-pointer items-center gap-3 rounded-lg border border-input bg-card px-3.5 py-2 transition-all duration-200 hover:border-brand-teal-mid/40 hover:bg-mist/50 has-checked:border-primary has-checked:bg-primary/5 has-focus-visible:ring-3 has-focus-visible:ring-ring/50"
             >
               <input
                 type="radio"
@@ -247,9 +250,16 @@ export function QuoteForm({ labels, products, contact }: Props) {
         />
       </Field>
 
-      <Button type="submit" size="xl" className="sm:col-span-2">
+      <Button
+        type="submit"
+        size="xl"
+        className="group sheen-surface shadow-md shadow-brand-teal/20 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-brand-teal/25 sm:col-span-2"
+      >
         {labels.submit}
-        <Send aria-hidden="true" className="rtl:-scale-x-100" />
+        <Send
+          aria-hidden="true"
+          className="transition-transform duration-300 group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5"
+        />
       </Button>
     </form>
   );

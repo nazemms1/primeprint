@@ -63,7 +63,10 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               { href: "#faq", label: nav.faq },
             ].map((link) => (
               <li key={link.href}>
-                <a href={link.href} className="inline-block py-1.5 text-muted-foreground hover:text-foreground">
+                <a
+                  href={link.href}
+                  className="inline-block py-1.5 text-muted-foreground transition-all duration-200 hover:translate-x-1 hover:text-foreground rtl:hover:-translate-x-1"
+                >
                   {link.label}
                 </a>
               </li>
@@ -82,7 +85,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                   rel="noopener noreferrer"
                   className="group flex min-h-11 items-center gap-3"
                 >
-                  <span className="grid size-10 shrink-0 place-items-center rounded-full bg-mist transition-colors group-hover:bg-brand-blush">
+                  <span className="grid size-10 shrink-0 place-items-center rounded-full bg-mist transition-all duration-200 group-hover:scale-105 group-hover:bg-brand-blush group-hover:text-brand-teal">
                     <Icon className="size-5" />
                   </span>
                   <span className="min-w-0">
@@ -97,7 +100,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             {address && (
               <li>
                 <a href={mapUrl} target="_blank" rel="noopener noreferrer" className="group flex min-h-11 items-center gap-3">
-                  <span className="grid size-10 shrink-0 place-items-center rounded-full bg-mist transition-colors group-hover:bg-brand-blush">
+                  <span className="grid size-10 shrink-0 place-items-center rounded-full bg-mist transition-all duration-200 group-hover:scale-105 group-hover:bg-brand-blush group-hover:text-brand-teal">
                     <MapPin aria-hidden="true" className="size-5" />
                   </span>
                   <span className="min-w-0">
@@ -116,8 +119,14 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <p>
             © {year} {brand.name}. {footer.rights}
           </p>
-          <a href="#top" className="inline-flex min-h-11 items-center gap-1.5 hover:text-foreground">
-            <ArrowUp aria-hidden="true" className="size-4" />
+          <a
+            href="#top"
+            className="group inline-flex min-h-11 items-center gap-1.5 transition-colors hover:text-foreground"
+          >
+            <ArrowUp
+              aria-hidden="true"
+              className="size-4 transition-transform duration-200 group-hover:-translate-y-0.5"
+            />
             {footer.backToTop}
           </a>
         </div>

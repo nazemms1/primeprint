@@ -76,9 +76,9 @@ export function CropMarks({ className }: { className?: string }) {
     "-bottom-3 -right-3 border-l border-t",
   ];
   return (
-    <div aria-hidden="true" className={cn("pointer-events-none text-ink/40", className)}>
+    <div aria-hidden="true" className={cn("pointer-events-none text-ink/40 transition-colors duration-300", className)}>
       {corners.map((corner) => (
-        <span key={corner} className={cn("absolute size-3 border-current", corner)} />
+        <span key={corner} className={cn("absolute size-3 border-current transition-transform duration-300", corner)} />
       ))}
     </div>
   );

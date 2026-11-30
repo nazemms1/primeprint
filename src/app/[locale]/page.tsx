@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
+import { PressTicker } from "@/components/motion/press-ticker";
 import { QuoteProvider } from "@/components/quote/quote-context";
 import { Cta } from "@/components/sections/cta";
 import { Faq } from "@/components/sections/faq";
@@ -52,6 +53,12 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <Header locale={locale} dict={dict} />
       <main id="main">
         <Hero dict={dict.hero} />
+        <PressTicker
+          items={[
+            ...Object.values(dict.products.items).map((item) => item.name),
+            ...dict.finishes.items.map((item) => item.name),
+          ]}
+        />
         <Products dict={dict.products} />
         <Process dict={dict.process} />
         <Finishes dict={dict.finishes} />
